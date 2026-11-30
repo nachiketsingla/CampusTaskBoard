@@ -19,9 +19,9 @@ mvn javafx:run
 ### Demo logins (password `demo123` for all)
 | Email | Skills |
 |---|---|
-| riya@thapar.edu | java, python, arduino |
-| aarav@thapar.edu | video editing, premiere pro, photography |
-| kabir@thapar.edu | design, figma, canva |
+| ksingh@thapar.edu | java, python, arduino |
+| njain@thapar.edu | video editing, premiere pro, photography |
+| nsingla@thapar.edu | design, figma, canva |
 
 To start with a fresh database, close the app and delete `campus_tasks.db`.
 
