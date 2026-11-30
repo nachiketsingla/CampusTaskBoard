@@ -1,0 +1,172 @@
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.UserDAO register
+INFO: Registered user aarav@thapar.edu
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.UserDAO register
+INFO: Registered user riya@thapar.edu
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.UserDAO register
+INFO: Registered user kabir@thapar.edu
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: Edit a 2-minute fest promo video
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: Fix my Arduino line-follower robot
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: Design a poster for a coding contest
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: Explain Java JDBC transactions before my viva
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: Proofread my internship SOP
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.dao.ApplicationDAO apply
+INFO: User 3 applied to task 1
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.util.DemoData seedIfEmpty
+INFO: Demo data added (password for all demo users: demo123)
+Nov 20, 2026 5:46:08 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 20, 2026 5:46:30 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: riya@thapar.edu
+Nov 20, 2026 5:46:59 PM com.thapar.tasks.dao.TaskDAO delete
+INFO: Task 5 deleted
+Nov 20, 2026 5:47:56 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 20, 2026 5:58:21 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 20, 2026 5:58:21 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 20, 2026 5:58:44 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: riya@thapar.edu
+Nov 20, 2026 5:59:23 PM com.thapar.tasks.dao.ApplicationDAO accept
+INFO: Application 1 accepted for task 1
+Nov 20, 2026 6:03:17 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: fuck me
+Nov 20, 2026 6:03:27 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 20, 2026 6:04:25 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 20, 2026 6:04:25 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 20, 2026 6:04:40 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: riya@thapar.edu
+Nov 20, 2026 6:11:45 PM com.thapar.tasks.dao.TaskDAO delete
+INFO: Task 6 deleted
+Nov 20, 2026 6:11:57 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: riya@thapar.edu
+Nov 20, 2026 6:12:55 PM com.thapar.tasks.dao.UserDAO register
+INFO: Registered user ksingh@thapar.edu
+Nov 20, 2026 6:13:15 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 20, 2026 6:16:08 PM com.thapar.tasks.dao.TaskDAO create
+INFO: Task posted: yuijijmjm
+Nov 20, 2026 6:17:17 PM com.thapar.tasks.dao.ApplicationDAO apply
+INFO: User 4 applied to task 3
+Nov 27, 2026 3:37:45 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 27, 2026 3:37:45 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 27, 2026 3:38:19 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 27, 2026 4:40:08 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 27, 2026 4:48:42 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 27, 2026 4:48:43 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 27, 2026 4:48:43 PM com.thapar.tasks.MainApp start
+INFO: Auto-login: ksingh@thapar.edu
+Nov 27, 2026 4:51:26 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: ksingh@thapar.edu
+Nov 27, 2026 4:52:38 PM com.thapar.tasks.dao.UserDAO register
+INFO: Registered user njain@thapar.edu
+Nov 27, 2026 4:53:13 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for njain@thapar.edu
+Nov 27, 2026 4:53:13 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: njain@thapar.edu
+Nov 27, 2026 4:59:21 PM com.thapar.tasks.dao.ApplicationDAO apply
+INFO: User 5 applied to task 8
+Nov 27, 2026 5:22:13 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: njain@thapar.edu
+Nov 27, 2026 5:28:14 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for ksingh@thapar.edu
+Nov 27, 2026 5:28:14 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 27, 2026 5:28:22 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 27, 2026 5:28:59 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 27, 2026 5:28:59 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 27, 2026 5:29:00 PM com.thapar.tasks.MainApp start
+INFO: Auto-login: ksingh@thapar.edu
+Nov 27, 2026 5:29:42 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: ksingh@thapar.edu
+Nov 27, 2026 5:30:03 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for njain@thapar.edu
+Nov 27, 2026 5:30:03 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: njain@thapar.edu
+Nov 27, 2026 5:33:37 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: njain@thapar.edu
+Nov 27, 2026 5:34:54 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for ksingh@thapar.edu
+Nov 27, 2026 5:34:54 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 27, 2026 5:39:09 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 27, 2026 5:39:40 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 27, 2026 5:39:40 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 27, 2026 5:39:53 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for ksingh@thapar.edu
+Nov 27, 2026 5:39:53 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 27, 2026 5:44:56 PM com.thapar.tasks.dao.ApplicationDAO apply
+INFO: User 4 applied to task 9
+Nov 27, 2026 5:48:35 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 27, 2026 5:56:13 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 27, 2026 5:56:13 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 27, 2026 5:56:26 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: njain@thapar.edu
+Nov 27, 2026 6:11:17 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 28, 2026 2:39:03 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 28, 2026 2:39:03 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 28, 2026 2:39:33 PM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for ksingh@thapar.edu
+Nov 28, 2026 2:39:33 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 28, 2026 2:40:24 PM com.thapar.tasks.dao.BaseDAO fail
+SEVERE: delete task failed: [SQLITE_CONSTRAINT_FOREIGNKEY] A foreign key constraint failed (FOREIGN KEY constraint failed)
+Nov 28, 2026 2:41:51 PM com.thapar.tasks.ui.MainView lambda$buildTopBar$0
+INFO: Logout: ksingh@thapar.edu
+Nov 28, 2026 2:41:57 PM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 28, 2026 6:54:16 PM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 28, 2026 6:54:16 PM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 28, 2026 6:54:33 PM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 29, 2026 1:01:41 AM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 30, 2026 9:26:23 AM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 30, 2026 9:26:23 AM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 30, 2026 9:26:47 AM com.thapar.tasks.util.SessionStore save
+INFO: Saved session for ksingh@thapar.edu
+Nov 30, 2026 9:26:47 AM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
+Nov 30, 2026 9:28:53 AM com.thapar.tasks.dao.BaseDAO fail
+SEVERE: delete task failed: [SQLITE_CONSTRAINT_FOREIGNKEY] A foreign key constraint failed (FOREIGN KEY constraint failed)
+Nov 30, 2026 9:29:16 AM com.thapar.tasks.MainApp stop
+INFO: Application closed
+Nov 30, 2026 11:46:03 AM com.thapar.tasks.util.DBUtil init
+INFO: Database ready: jdbc:sqlite:campus_tasks.db
+Nov 30, 2026 11:46:03 AM com.thapar.tasks.MainApp init
+INFO: Application initialised
+Nov 30, 2026 11:46:13 AM com.thapar.tasks.ui.LoginView handleLogin
+INFO: Login: ksingh@thapar.edu
